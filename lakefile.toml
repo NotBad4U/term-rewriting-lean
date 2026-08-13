@@ -1,0 +1,17 @@
+name = "term-rewriting-lean"
+version = "0.1.0"
+defaultTargets = ["term-rewriting-lean", "tests"]
+
+[[lean_lib]]
+name = "TermRewritingLean"
+
+[[lean_lib]]
+name = "Tests"
+
+[[lean_exe]]
+name = "term-rewriting-lean"
+root = "Main"
+
+[[lean_exe]]
+name = "tests"
+root = "Tests.Main"
